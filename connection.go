@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-package connection_verification
+package conver
 
 // DNSLookupFunc defines the interface for DNS TXT record lookups
 type DNSLookupFunc func(name string) ([]string, error)

@@ -12,12 +12,12 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-package connection_verification
+package conver
 
 import (
 	"context"
 
-	"git.gay/odyssey/connection-verification/method"
+	"git.gay/odyssey/conver/method"
 )
 
 func (c *Connection) Verify(ctx context.Context, m *method.Method) (bool, error) {

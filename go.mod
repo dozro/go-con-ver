@@ -1,4 +1,4 @@
-module git.gay/odyssey/connection-verification
+module git.gay/odyssey/conver
 
 go 1.26
 
