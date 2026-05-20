@@ -4,6 +4,20 @@
 
 Tool to verify connections, as per [MSC4464](https://github.com/matrix-org/matrix-spec-proposals/pull/4464)
 
+**What this Package does**:
+
+- Implement the verification logic as per [MSC4464](https://github.com/matrix-org/matrix-spec-proposals/pull/4464)
+
+**What this Package does NOT do**:
+
+- Implement client-to-server handling described in [MSC4464](https://github.com/matrix-org/matrix-spec-proposals/pull/4464)
+
+## Get the package
+
+```bash
+go get git.gay/odyssey/conver
+```
+
 ## Example Usage
 
 ```go
@@ -23,7 +37,7 @@ con.Verify(context.Todo(), method.RELATION)
 
 - [main repo at git.gay](https://git.gay/odyssey/conver)
 - [mirror at codeberg](https://codeberg.org/dozrye/matrix-conver)
-- [mirror at github](https://github.com/dozro/go-con-ver)
+- [mirror at GitHub](https://github.com/dozro/go-con-ver)
 
 ## Licensing
 
